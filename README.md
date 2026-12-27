@@ -12,4 +12,7 @@
 - [Creative Fatigue Review Log](docs/creative-fatigue-review-log.md)
 - [Native Ad Landing Page Alignment](docs/native-ad-landing-page-alignment.md)
 - [Short-Video Creative Test Plan](docs/short-video-creative-test-plan.md)
+- [Inventory Delivery Reconciliation](docs/inventory-delivery-reconciliation.md)
+- [Media Buy Order Verification](docs/media-buy-order-verification.md)
+- [Rental Listing Campaign Brief](docs/rental-listing-campaign-brief.md)
 <!-- github-publisher:index:end -->
