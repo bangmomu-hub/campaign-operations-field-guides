@@ -9,4 +9,7 @@
 - [Budget Reforecast Workbook Guide](docs/budget-reforecast-workbook-guide.md)
 - [Campaign Naming Convention](docs/campaign-naming-convention.md)
 - [Conversion Event QA](docs/conversion-event-qa.md)
+- [Creative Fatigue Review Log](docs/creative-fatigue-review-log.md)
+- [Native Ad Landing Page Alignment](docs/native-ad-landing-page-alignment.md)
+- [Short-Video Creative Test Plan](docs/short-video-creative-test-plan.md)
 <!-- github-publisher:index:end -->
