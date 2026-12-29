@@ -21,4 +21,7 @@
 - [App Store Destination Market Matrix](docs/app-store-destination-market-matrix.md)
 - [Campaign Creative Subtitle QA](docs/campaign-creative-subtitle-qa.md)
 - [Install Campaign Release Notes Handoff](docs/install-campaign-release-notes-handoff.md)
+- [App Campaign Device Compatibility Review](docs/app-campaign-device-compatibility-review.md)
+- [Campaign Asset Approval Register](docs/campaign-asset-approval-register.md)
+- [Campaign Creative Expiry Calendar](docs/campaign-creative-expiry-calendar.md)
 <!-- github-publisher:index:end -->
