@@ -15,4 +15,7 @@
 - [Inventory Delivery Reconciliation](docs/inventory-delivery-reconciliation.md)
 - [Media Buy Order Verification](docs/media-buy-order-verification.md)
 - [Rental Listing Campaign Brief](docs/rental-listing-campaign-brief.md)
+- [App Landing Page Journey Review](docs/app-landing-page-journey-review.md)
+- [App Release Creative Version Control](docs/app-release-creative-version-control.md)
+- [Mobile Campaign Destination Regression](docs/mobile-campaign-destination-regression.md)
 <!-- github-publisher:index:end -->
