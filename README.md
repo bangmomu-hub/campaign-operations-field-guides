@@ -18,4 +18,7 @@
 - [App Landing Page Journey Review](docs/app-landing-page-journey-review.md)
 - [App Release Creative Version Control](docs/app-release-creative-version-control.md)
 - [Mobile Campaign Destination Regression](docs/mobile-campaign-destination-regression.md)
+- [App Store Destination Market Matrix](docs/app-store-destination-market-matrix.md)
+- [Campaign Creative Subtitle QA](docs/campaign-creative-subtitle-qa.md)
+- [Install Campaign Release Notes Handoff](docs/install-campaign-release-notes-handoff.md)
 <!-- github-publisher:index:end -->
