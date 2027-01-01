@@ -24,4 +24,7 @@
 - [App Campaign Device Compatibility Review](docs/app-campaign-device-compatibility-review.md)
 - [Campaign Asset Approval Register](docs/campaign-asset-approval-register.md)
 - [Campaign Creative Expiry Calendar](docs/campaign-creative-expiry-calendar.md)
+- [Campaign Attribution Change Log](docs/campaign-attribution-change-log.md)
+- [Campaign Budget Pacing Handoff](docs/campaign-budget-pacing-handoff.md)
+- [Campaign Landing Page Locale Handoff](docs/campaign-landing-page-locale-handoff.md)
 <!-- github-publisher:index:end -->
