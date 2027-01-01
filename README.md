@@ -27,4 +27,7 @@
 - [Campaign Attribution Change Log](docs/campaign-attribution-change-log.md)
 - [Campaign Budget Pacing Handoff](docs/campaign-budget-pacing-handoff.md)
 - [Campaign Landing Page Locale Handoff](docs/campaign-landing-page-locale-handoff.md)
+- [Campaign Audience Overlap Review](docs/campaign-audience-overlap-review.md)
+- [Campaign Creative Pause Checklist](docs/campaign-creative-pause-checklist.md)
+- [Campaign Experiment Readout Checklist](docs/campaign-experiment-readout-checklist.md)
 <!-- github-publisher:index:end -->
